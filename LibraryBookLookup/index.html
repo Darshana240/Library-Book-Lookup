@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14532d">
+<title>Library Book Lookup</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside>
+  <div class="brand">📚 <span>College Library</span></div>
+  <nav>
+    <a href="#dashboard">🏠 <span>Dashboard</span></a>
+    <a href="#books">🔍 <span>Books</span></a>
+    <a href="#availability">✅ <span>Availability</span></a>
+    <a href="#admin">⚙️ <span>Admin</span></a>
+  </nav>
+</aside>
+<div class="page">
+  <header>
+    <div class="mobile-title">📚 College Library</div>
+    <input id="search" type="search" placeholder="Search title, author, ISBN or category" aria-label="Search books">
+    <button id="install" class="btn">⬇ Install app</button>
+  </header>
+  <div id="offline" hidden>You are offline. Saved books are still available.</div>
+  <main id="view"></main>
+</div>
+<dialog id="modal"></dialog>
+<script src="script.js"></script>
+</body>
+</html>
